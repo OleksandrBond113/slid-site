@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <title>SLID — Крафтові подарунки та вироби з гравіюванням на замовлення</title>
+  <meta name="description" content="SLID — авторські ножі, фляги, металеві жетони, гравійоване скло та шкіряні вироби. Індивідуальне гравіювання, подарунки з історією та пам’яттю.">
+  <meta name="keywords" content="крафтові подарунки, ніж з гравіюванням, гравіювання металу, подарунок військовому, жетон з позивним, гравіювання скла, шкіряні вироби ручної роботи, подарункові набори">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SLID — Trace & Memory">
+  <meta property="og:description" content="Речі, що залишають слід у пам’яті. Створені в єдиному екземплярі.">
+  <meta property="og:image" content="assets/hero-gift-composition.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#11110f;--bg2:#191815;--panel:#201e1a;--paper:#e9e4da;--ink:#201e1a;--muted:#aaa397;--gold:#b99a6b;--gold2:#d0b58b;--line:rgba(207,181,139,.22);--white:#f4f0e8;--max:1200px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button,input,textarea{font:inherit}.container{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{color:var(--gold2);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}.section-head h2{margin:8px 0 0;font:600 clamp(2rem,4vw,3.15rem)/1.1 "Playfair Display",serif}.section-head p{max-width:430px;color:var(--muted);margin:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;background:var(--gold);color:#171512;border:1px solid var(--gold);font-weight:700;font-size:.88rem;transition:.25s;cursor:pointer}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn-outline{background:transparent;color:var(--white);border-color:var(--line)}.btn-outline:hover{color:#171512}.text-link{color:var(--gold2);font-size:.88rem;font-weight:700}.topline{border-bottom:1px solid rgba(255,255,255,.07);font-size:.72rem;color:var(--muted)}.topline .container{display:flex;justify-content:space-between;padding:9px 0}.header{position:sticky;top:0;z-index:20;background:rgba(17,17,15,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:236px;height:66px;background:#ffffff;border-radius:6px;border:1px solid var(--line);overflow:hidden;padding:2px 6px}.brand-logo{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:scale(1.18)}.brand-mark,.brand-name,.brand-tag{display:none}.nav-links{display:flex;gap:28px;align-items:center;font-size:.82rem;color:#d7d0c4}.nav-links a:hover{color:var(--gold2)}.nav-cta{padding:10px 15px;border:1px solid var(--line);color:var(--gold2);font-size:.8rem}.menu-btn{display:none;background:none;border:0;color:var(--white);font-size:1.6rem}
+    .hero{min-height:650px;position:relative;display:flex;align-items:center;overflow:hidden;background:#171512}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,11,.96) 0%,rgba(13,13,11,.82) 39%,rgba(13,13,11,.18) 100%),url("assets/hero-gift-composition.webp") center/cover}.hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,var(--bg))}.hero-content{position:relative;z-index:1;max-width:650px;padding:90px 0 110px}.hero h1{font:600 clamp(2.8rem,6vw,5.3rem)/1.04 "Playfair Display",serif;margin:18px 0 22px;letter-spacing:-.025em}.hero h1 em{color:var(--gold2);font-style:normal}.hero-copy{font-size:1.05rem;color:#d2ccc1;max-width:550px}.hero-note{border-left:2px solid var(--gold);padding-left:16px;margin:28px 0;color:#c0b8aa;font-size:.9rem;max-width:490px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-foot{display:flex;gap:28px;margin-top:52px;color:#c5bdae;font-size:.76rem}.hero-foot strong{display:block;color:var(--gold2);font:600 1.25rem "Playfair Display",serif}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;color:var(--gold2);font:500 .8rem "Playfair Display",serif;letter-spacing:.12em;text-align:center}
+    .categories{background:var(--paper);color:var(--ink);padding:76px 0}.categories .eyebrow{color:#8a6e47}.categories .section-head p{color:#6d675e}.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.cat-card{position:relative;min-height:235px;overflow:hidden;background:#24211c;color:white}.cat-card img{position:absolute;inset:0;transition:transform .5s}.cat-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.03) 75%)}.cat-card:hover img{transform:scale(1.06)}.cat-copy{position:absolute;z-index:1;bottom:18px;left:18px;right:16px}.cat-copy h3{font:600 1.25rem "Playfair Display",serif;margin:0 0 5px}.cat-copy span{font-size:.74rem;color:#ddd4c6}
+    .products{background:var(--paper);color:var(--ink);padding:12px 0 90px}.products .eyebrow{color:#8a6e47}.products .section-head p{color:#6d675e}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{background:#f5f1e9;border:1px solid #d9d1c4}.product-img{height:245px;overflow:hidden;background:#29251f}.product-img img{transition:transform .5s}.product-card:hover .product-img img{transform:scale(1.05)}.product-info{padding:17px}.product-type{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:#8a6e47;font-weight:700}.product-info h3{font:600 1.22rem "Playfair Display",serif;margin:7px 0}.product-info p{font-size:.83rem;color:#716b61;min-height:48px;margin:0 0 15px}.product-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ded7cb;padding-top:13px}.product-bottom span{font-size:.78rem;font-weight:700}.product-bottom button{background:#211f1b;color:#f5f1e9;border:0;width:38px;height:38px;cursor:pointer;font-size:1.2rem}.product-bottom button:hover{background:#9b7b50}
+    .manifesto{display:grid;grid-template-columns:1fr 1fr;min-height:520px}.manifesto-image{min-height:420px}.manifesto-image img{height:100%}.manifesto-copy{padding:70px clamp(30px,7vw,100px);background:#1b1915;display:flex;flex-direction:column;justify-content:center}.manifesto-copy h2{font:600 clamp(2.2rem,4vw,3.5rem)/1.1 "Playfair Display",serif;margin:14px 0 22px}.manifesto-copy h2 em{color:var(--gold2);font-style:normal}.manifesto-copy p{color:#c0b9ad;max-width:500px}.manifesto-copy .btn{align-self:flex-start;margin-top:22px}
+    .occasions{background:#e9e4da;color:var(--ink)}.occasions .eyebrow{color:#8a6e47}.occasion-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.occasion{padding:28px;background:#f5f1e9;border:1px solid #d8d0c4}.occasion .num{font:600 2rem "Playfair Display",serif;color:#a2845b}.occasion h3{font:600 1.35rem "Playfair Display",serif;margin:12px 0 8px}.occasion p{color:#6d675e;font-size:.88rem;margin:0}
+    .process{background:#171613}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.step{border-top:1px solid var(--line);padding-top:22px}.step-no{color:var(--gold2);font:600 2rem "Playfair Display",serif}.step h3{font:600 1.35rem "Playfair Display",serif;margin:10px 0}.step p{color:var(--muted);font-size:.9rem;margin:0}
+    .custom{background:linear-gradient(90deg,rgba(15,14,12,.97),rgba(15,14,12,.62)),url("assets/knife-engraved.webp") center/cover;padding:100px 0}.custom-inner{max-width:650px}.custom h2{font:600 clamp(2.4rem,5vw,4rem)/1.08 "Playfair Display",serif;margin:15px 0}.custom p{color:#d0c8bb;max-width:570px}
+    .contact{background:#e9e4da;color:var(--ink)}.contact .eyebrow{color:#8a6e47}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}.contact h2{font:600 clamp(2.3rem,4vw,3.5rem)/1.08 "Playfair Display",serif;margin:12px 0 18px}.contact-intro{color:#6d675e}.contact-list{display:grid;gap:13px;margin-top:28px}.contact-item{display:flex;gap:13px;align-items:center}.contact-icon{width:42px;height:42px;background:#dcd4c7;display:grid;place-items:center;color:#8a6e47;font-size:1.1rem}.contact-item small{display:block;color:#82796c;font-size:.7rem}.contact-item strong{font-size:.9rem}.contact-form{background:#f5f1e9;padding:30px;border:1px solid #d8d0c4}.contact-form h3{font:600 1.6rem "Playfair Display",serif;margin:0 0 6px}.contact-form>p{color:#756e63;font-size:.84rem;margin:0 0 20px}.field{margin-bottom:13px}.field label{display:block;font-size:.75rem;font-weight:700;margin-bottom:6px}.field input,.field textarea{width:100%;padding:13px 14px;border:1px solid #d5ccbf;background:#fffdf9;color:#211f1b;outline:none}.field input:focus,.field textarea:focus{border-color:#9b7b50}.field textarea{min-height:100px;resize:vertical}.contact-form .btn{width:100%}.form-hint{font-size:.7rem!important;color:#82796c!important;margin-top:12px!important}
+    .footer{background:#0c0c0b;padding:36px 0 24px}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}.footer .brand{margin-right:auto}.footer p{color:#8e887e;font-size:.76rem}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:.78rem;color:#c9c1b5}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:20px;color:#777168;font-size:.7rem}.social{display:flex;gap:14px;color:var(--gold2)}
+    .telegram-float{position:fixed;right:22px;bottom:22px;z-index:30;width:56px;height:56px;border-radius:50%;background:#229ed9;color:white;display:grid;place-items:center;box-shadow:0 8px 25px #0008;font-size:1.35rem;border:2px solid #ffffff30}.telegram-float:hover{transform:translateY(-3px)}
+    @media(max-width:900px){.nav-links{gap:15px}.cat-grid{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:590px}.manifesto{grid-template-columns:1fr}.manifesto-image{height:340px}.manifesto-copy{padding:55px 32px}.contact-grid{gap:25px}}
+    @media(max-width:650px){.container{width:min(100% - 34px,var(--max))}.topline .container{justify-content:center}.topline .container span:last-child{display:none}.nav{height:68px}.brand{width:192px;height:54px;padding:2px 5px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#151411;padding:18px 24px 24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{padding:9px 0}.nav-cta{text-align:center}.hero{min-height:650px}.hero:before{background:linear-gradient(90deg,rgba(13,13,11,.94),rgba(13,13,11,.58)),url("assets/hero-gift-composition.webp") center/cover}.hero-content{padding:75px 0 90px}.hero h1{font-size:clamp(2.65rem,13vw,4rem)}.hero-copy{font-size:.95rem}.hero-foot{gap:17px;flex-wrap:wrap;margin-top:35px}.section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:14px}.categories{padding:65px 0 35px}.cat-grid{grid-template-columns:repeat(2,1fr);gap:10px}.cat-card{min-height:190px}.cat-copy{left:13px;bottom:13px}.cat-copy h3{font-size:1.05rem}.products{padding:20px 0 65px}.product-grid{gap:10px}.product-img{height:175px}.product-info{padding:12px}.product-info h3{font-size:1.05rem}.product-info p{font-size:.76rem;min-height:60px}.product-bottom span{font-size:.68rem}.product-bottom button{width:34px;height:34px}.occasion-grid,.steps{grid-template-columns:1fr;gap:13px}.occasion{padding:22px}.custom{padding:75px 0;background-position:60% center}.contact-grid{grid-template-columns:1fr;gap:28px}.contact-form{padding:22px}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-links{gap:14px}.telegram-float{width:50px;height:50px;right:15px;bottom:15px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Store",
+    "name":"SLID — Trace & Memory",
+    "description":"Крафтові вироби та персоналізовані подарунки з гравіюванням на замовлення.",
+    "areaServed":"UA",
+    "priceRange":"За запитом",
+    "email":"alex-80bond@ukr.net",
+    "telephone":"+380979745675"
+  }
+  </script>
+</head>
+<body>
+  <!-- Перед публікацією покладіть logo.png поруч з index.html та флягу як assets/flask-engraved.webp. -->
+  <div class="topline"><div class="container"><span>Авторські речі. Особисті історії. Пам’ять поза часом.</span><span>Виготовлення на замовлення · Доставка по Україні</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="SLID — на головну"><img class="brand-logo" src="logo.png" alt="SLID — Trace &amp; Memory"></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Головна навігація">
+        <a href="#catalog">Каталог</a><a href="#about">Про SLID</a><a href="#custom">Гравіювання</a><a href="#order">Як замовити</a><a href="#contacts">Контакти</a>
+        <a class="nav-cta" data-telegram href="#">Обговорити замовлення ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container"><div class="hero-content">
+        <div class="eyebrow">Речі з історією · Створені вручну</div>
+        <h1>Твій <em>Слід</em> —<br>у речах, що<br>залишаються.</h1>
+        <p class="hero-copy">Крафтові вироби та подарунки з індивідуальним гравіюванням. Для себе, близьких, побратимів і людей, яким хочеться сказати більше, ніж словами.</p>
+        <p class="hero-note">Знаки пам’яті. Відлуння спогадів. Слід у часі та пам’яті — викарбуваний відбиток важливих моментів, що не зникає.</p>
+        <div class="hero-actions"><a class="btn" href="#catalog">Обрати свій Слід <span>→</span></a><a class="btn btn-outline" data-telegram href="#">Створити подарунок на замовлення</a></div>
+        <div class="hero-foot"><div><strong>01</strong> Єдиний екземпляр</div><div><strong>02</strong> Персональний сенс</div><div><strong>03</strong> Ручна робота</div></div>
+      </div></div>
+    </section>
+    <div class="ticker">НЕ ПРОСТО РІЧ — ОСОБИСТА ІСТОРІЯ, ЗБЕРЕЖЕНА В МЕТАЛІ, СКЛІ ТА ШКІРІ</div>
+
+    <section class="categories" id="catalog">
+      <div class="container">
+        <div class="section-head"><div><div class="eyebrow">Знайдіть те, що відгукується</div><h2>Категорії виробів</h2></div><p>Кожен матеріал має свій характер. Кожне гравіювання — свій зміст. Оберіть основу для подарунка, який матиме значення.</p></div>
+        <div class="cat-grid">
+          <a class="cat-card" href="#products"><img loading="lazy" src="assets/knife-engraved.webp" alt="Авторський ніж з дерев'яним руків'ям"><div class="cat-copy"><h3>Ножі з гравіюванням</h3><span>Метал · дерево · характер</span></div></a>
+          <a class="cat-card" href="#products"><img loading="lazy" src="assets/glass-engraved.webp" alt="Скляний келих для напою"><div class="cat-copy"><h3>Скло та келихи</h3><span>Індивідуальне гравіювання</span></div></a>
+          <a class="cat-card" href="#products"><img loading="lazy" src="assets/leather-wallet.webp" alt="Шкіряний гаманець ручної роботи"><div class="cat-copy"><h3>Шкіряні вироби</h3><span>Натуральна шкіра</span></div></a>
+          <a class="cat-card" href="#products"><img loading="lazy" src="assets/flask-engraved.webp" alt="Металева фляга з гравіюванням на тему полювання та рибалки"><div class="cat-copy"><h3>Металеві аксесуари</h3><span>Фляги · жетони · шильди</span></div></a>
+          <a class="cat-card" href="#products"><img loading="lazy" src="assets/hero-gift-composition.webp" alt="Подарункова коробка"><div class="cat-copy"><h3>Подарункові набори</h3><span>Зібрані з особливим сенсом</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head"><div><div class="eyebrow">Обрані ідеї для особливих людей</div><h2>Популярні вироби</h2></div><p>Це приклади напрямків. Фінальний дизайн, напис, символіку та комплектацію узгоджуємо індивідуально.</p></div>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-img"><img loading="lazy" src="assets/knife-engraved.webp" alt="Ніж з декоративним гравіюванням на клинку"></div><div class="product-info"><div class="product-type">Метал · авторська робота</div><h3>Ніж з персональним гравіюванням</h3><p>Ім’я, дата, символ або сюжет, що має особисте значення.</p><div class="product-bottom"><span>Вартість — за запитом</span><button type="button" data-product="Ніж з персональним гравіюванням" aria-label="Замовити ніж">↗</button></div></div></article>
+          <article class="product-card"><div class="product-img"><img loading="lazy" src="assets/glass-whisky.webp" alt="Скляний келих з напоєм"></div><div class="product-info"><div class="product-type">Скло · механічне гравіювання</div><h3>Келих або стакан з написом</h3><p>Монограма, пам’ятна дата, побажання чи авторський малюнок.</p><div class="product-bottom"><span>Вартість — за запитом</span><button type="button" data-product="Келих або стакан з гравіюванням" aria-label="Замовити келих">↗</button></div></div></article>
+          <article class="product-card"><div class="product-img"><img loading="lazy" src="assets/leather-wallet.webp" alt="Шкіряний гаманець ручної роботи"></div><div class="product-info"><div class="product-type">Натуральна шкіра</div><h3>Гаманець або картхолдер</h3><p>Лаконічний аксесуар з тисненням ініціалів чи особистого знака.</p><div class="product-bottom"><span>Вартість — за запитом</span><button type="button" data-product="Шкіряний гаманець або картхолдер" aria-label="Замовити шкіряний виріб">↗</button></div></div></article>
+          <article class="product-card"><div class="product-img"><img loading="lazy" src="assets/flask-engraved.webp" alt="Фляга з травленим гравіюванням на тему полювання та рибалки"></div><div class="product-info"><div class="product-type">Метал · травлення</div><h3>Фляга з гравіюванням</h3><p>Сюжет полювання та рибалки, орнамент або персональний знак у глибокому травленні.</p><div class="product-bottom"><span>Вартість — за запитом</span><button type="button" data-product="Фляга з гравіюванням (полювання / рибалка)" aria-label="Замовити флягу">↗</button></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-image"><img loading="lazy" src="assets/wooden-gift-box.webp" alt="Робочий стіл майстра та інструменти для створення авторських речей"></div>
+      <div class="manifesto-copy"><div class="eyebrow">Філософія SLID · Trace & Memory</div><h2>Є речі, які не хочеться просто <em>зберігати.</em></h2><p>Їх хочеться передавати. Брати із собою. Торкатися й згадувати. SLID створює предмети, у яких матеріал зустрічається зі змістом: метал зберігає знак, скло — момент, шкіра — тепло дотику.</p><p>Ми допомагаємо перетворити вашу ідею, символ або слова на особисту річ — не масовий сувенір, а викарбуваний відбиток згадок.</p><a class="btn" href="#contacts">Розповісти свою історію →</a></div>
+    </section>
+
+    <section class="occasions section">
+      <div class="container"><div class="section-head"><div><div class="eyebrow">Подарунок із сенсом</div><h2>Для тих, хто важливий</h2></div><p>Коли звичайного подарунка замало, персональна річ допомагає сказати про повагу, вдячність і пам’ять.</p></div>
+        <div class="occasion-grid">
+          <article class="occasion"><div class="num">01</div><h3>Побратимам і військовим</h3><p>Жетони, шильди, фляги, ножі та пам’ятні речі з позивними, символікою підрозділу, датою або особистим знаком.</p></article>
+          <article class="occasion"><div class="num">02</div><h3>Керівникам і колегам</h3><p>Стримані подарункові набори, келихи, шкіряні аксесуари та предмети з персональним написом.</p></article>
+          <article class="occasion"><div class="num">03</div><h3>Близьким і особливим людям</h3><p>Річ на річницю, день народження, подяку чи важливу дату. Подарунок, який продовжує історію.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="custom" id="custom"><div class="container"><div class="custom-inner"><div class="eyebrow">Ваша ідея — наш спільний проєкт</div><h2>Замовте гравіювання, яке має значення.</h2><p>Ім’я, позивний, герб, координати, фраза, дата або авторський ескіз. Підберемо матеріал і спосіб нанесення: електрохімічне травлення металу або механічне гравіювання скла — відповідно до виробу.</p><a class="btn" data-telegram href="#">Обговорити індивідуальне замовлення →</a></div></div></section>
+
+    <section class="process section" id="order"><div class="container"><div class="section-head"><div><div class="eyebrow">Просто. Особисто. Без зайвих кроків.</div><h2>Як створюється ваш Слід</h2></div><p>Жодного кошика та складних форм. Ви спілкуєтеся з нами напряму — від задуму до готового виробу.</p></div>
+      <div class="steps"><article class="step"><div class="step-no">01</div><h3>Розкажіть задум</h3><p>Напишіть у Telegram або залиште заявку. Опишіть виріб, подію, символ чи текст, який хочете зберегти.</p></article><article class="step"><div class="step-no">02</div><h3>Узгодимо деталі</h3><p>Підберемо матеріал, формат, спосіб гравіювання, ескіз, термін і вартість. Погодимо макет перед виготовленням.</p></article><article class="step"><div class="step-no">03</div><h3>Створимо й доставимо</h3><p>Виготовимо ваш персональний виріб та узгодимо зручний спосіб отримання і доставки.</p></article></div>
+    </div></section>
+
+    <section class="contact section" id="contacts"><div class="container"><div class="contact-grid">
+      <div><div class="eyebrow">Залиште свій знак у часі</div><h2>Почнімо з вашої ідеї.</h2><p class="contact-intro">Розкажіть, для кого ця річ і що вона має означати. Ми допоможемо знайти форму для вашої історії — від невеликого жетона до особливого подарункового набору.</p>
+        <div class="contact-list">
+          <a class="contact-item" data-phone1 href="#"><span class="contact-icon">☎</span><span><small>Телефон 1</small><strong data-phone1-text>+380 97 974 56 75</strong></span></a>
+          <a class="contact-item" data-phone2 href="#"><span class="contact-icon">☎</span><span><small>Телефон 2</small><strong data-phone2-text>+380 95 845 92 30</strong></span></a>
+          <a class="contact-item" data-email href="#"><span class="contact-icon">✉</span><span><small>Електронна пошта</small><strong data-email-text>alex-80bond@ukr.net</strong></span></a>
+          <a class="contact-item" data-telegram href="#"><span class="contact-icon">↗</span><span><small>Telegram</small><strong>Написати нам у Telegram</strong></span></a>
+          <a class="contact-item" data-viber href="#"><span class="contact-icon">V</span><span><small>Viber</small><strong>Зв’язатися у Viber</strong></span></a>
+        </div>
+      </div>
+      <form class="contact-form" id="leadForm"><h3>Залишити заявку</h3><p>Заповніть коротку форму — заявка відкриється у Telegram.</p>
+        <div class="field"><label for="name">Як до вас звертатися?</label><input id="name" name="name" placeholder="Ваше ім’я" required></div>
+        <div class="field"><label for="contact">Телефон або Telegram</label><input id="contact" name="contact" placeholder="+380… або @username" required></div>
+        <div class="field"><label for="idea">Що хочете замовити?</label><textarea id="idea" name="idea" placeholder="Наприклад: жетон із позивним, подарунок керівнику, келих із пам’ятною датою…"></textarea></div>
+        <button class="btn" type="submit">Надіслати заявку →</button><p class="form-hint">Натискаючи кнопку, ви погоджуєтеся на використання наданих контактів для відповіді на ваш запит. Форма не зберігає дані на цьому сайті.</p>
+      </form>
+    </div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-top"><a class="brand" href="#home" aria-label="SLID — на головну"><img class="brand-logo" src="logo.png" alt="SLID — Trace &amp; Memory"></a><div class="footer-links"><a href="#catalog">Каталог</a><a href="#about">Про нас</a><a href="#custom">Гравіювання</a><a href="#order">Як замовити</a><a href="#contacts">Контакти</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> SLID. Речі, що залишають слід у пам’яті.</span><span>Створено з увагою до деталей.</span></div></div></footer>
+  <a class="telegram-float" data-telegram href="#" aria-label="Написати в Telegram" title="Написати в Telegram">➤</a>
+
+  <script>
+    // CONFIG: перед публікацією внесіть реальні контакти та посилання.
+    const CONFIG = {
+      phone1: "+380979745675",
+      phone2: "+380958459230",
+      email: "alex-80bond@ukr.net",
+      telegram: "https://t.me/SLID_Trace_bot",
+      viber: "viber://chat?number=%2B380979745675"
+    };
+
+    document.querySelectorAll("[data-telegram]").forEach(el => el.href = CONFIG.telegram);
+    document.querySelectorAll("[data-viber]").forEach(el => el.href = CONFIG.viber);
+    document.querySelectorAll("[data-phone1]").forEach(el => el.href = "tel:" + CONFIG.phone1);
+    document.querySelectorAll("[data-phone2]").forEach(el => el.href = "tel:" + CONFIG.phone2);
+    document.querySelectorAll("[data-phone1-text]").forEach(el => el.textContent = CONFIG.phone1);
+    document.querySelectorAll("[data-phone2-text]").forEach(el => el.textContent = CONFIG.phone2);
+    document.querySelectorAll("[data-email]").forEach(el => el.href = "mailto:" + CONFIG.email);
+    document.querySelectorAll("[data-email-text]").forEach(el => el.textContent = CONFIG.email);
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.textContent = isOpen ? "×" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    }));
+
+    async function copyAndOpenTelegram(message, startPayload) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(message);
+          alert("Текст заявки скопійовано. У Telegram вставте його в чат із ботом і надішліть.");
+        } else {
+          prompt("Скопіюйте текст заявки та надішліть його боту:", message);
+        }
+      } catch (e) {
+        prompt("Скопіюйте текст заявки та надішліть його боту:", message);
+      }
+      window.open(CONFIG.telegram + "?start=" + encodeURIComponent(startPayload), "_blank");
+    }
+
+    document.querySelectorAll("[data-product]").forEach(button => {
+      button.addEventListener("click", () => {
+        const product = button.dataset.product;
+        const message = `Вітаю! Цікавить замовлення: ${product}. Розкажіть, будь ласка, про варіанти, терміни та вартість.`;
+        copyAndOpenTelegram(message, "product_inquiry");
+      });
+    });
+
+    document.getElementById("leadForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const message = [
+        "Нова заявка із сайту SLID",
+        "Ім’я: " + data.get("name"),
+        "Контакт: " + data.get("contact"),
+        "Запит: " + (data.get("idea") || "Не вказано")
+      ].join("\n");
+      copyAndOpenTelegram(message, "site_lead");
+    });
+  </script>
+</body>
+</html>

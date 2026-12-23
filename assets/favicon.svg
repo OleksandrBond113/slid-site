@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<circle cx="256" cy="256" r="238" fill="#090908" stroke="#c5a477" stroke-width="12"/>
+<circle cx="256" cy="256" r="218" fill="none" stroke="#8c693f" stroke-width="4"/>
+<path d="M95 220 L165 137 L203 163 L256 87 L310 163 L347 137 L417 220 L375 207 L344 181 L317 195 L287 153 L256 119 L225 153 L195 195 L168 181 L137 207Z" fill="#b99464" stroke="#dfc59b" stroke-width="4"/>
+<g fill="#090908" stroke="#090908" stroke-width="4">
+<path d="M145 215L166 176L157 181L174 145L191 181L182 176L203 215Z"/>
+<path d="M204 215L225 168L216 175L236 135L256 175L247 168L268 215Z"/>
+<path d="M265 215L286 168L277 175L297 135L317 175L308 168L329 215Z"/>
+<path d="M324 215L345 176L336 181L353 145L370 181L361 176L382 215Z"/>
+</g>
+<text x="256" y="345" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="145" fill="#d8bd91">SLID</text>
+<text x="256" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#d8bd91">TRACE &amp; MEMORY</text>
+</svg>
